@@ -14,13 +14,15 @@ Step 2: Transfer files to tufts instructions (from 2021, may not be completely u
 
 Step 3: [Run 1e1p BDT selection and make txt files](https://github.com/kmason03/NueAppearenceStudy/wiki/1e1p-Selection) (to do: get the 1mu1p selection instructions from Josh)
 
-Step 4: Form input root files
+Step 4: Get the pi0 weights test files
 
-Step 5: get reweightable systematic uncertainties
+Step 5: Form input root files
 
-Step 6: get detector systematics
+Step 6: get reweightable systematic uncertainties
 
-Step 7: put all inputs on tufts to run SBNFit code
+Step 7: get detector systematics
+
+Step 8: put all inputs on tufts to run SBNFit code
 
 ## **Run all of the SBNFit studies**
 
