@@ -31,7 +31,7 @@ Step 8: put all inputs on tufts to run SBNFit code
 
 Studies include: Wilks' theorem sensitivity, Fake data studies, Data results, FC Results (in progress)
 
-For full details of studies see SBNFit Branch (add link)
+SBNfit is contained in [whipping_star](https://github.com/kmason03/whipping_star/tree/kmason_3plus1)
 
 ## **Analyze Results and Make plots**
 
