@@ -16,7 +16,7 @@ Step 3: [Run 1e1p BDT selection and make txt files](https://github.com/kmason03/
 
 Step 4: [Get the pi0 weight text files](https://github.com/kmason03/NueAppearenceStudy/wiki/Getting-the-pi0-weights)
 
-Step 5: Form input root files
+Step 5: [Form SBNFit input root files](https://github.com/kmason03/NueAppearenceStudy/wiki/Form-Input-Root-Files)
 
 Step 6: get reweightable systematic uncertainties
 
