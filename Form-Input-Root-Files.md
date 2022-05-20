@@ -6,6 +6,8 @@ This step is done using my branch of whipping star, originally based on Lauren's
 
 [Setup on Fermilab Cluster](https://github.com/kmason03/whipping_star/wiki/Running-on-Fermilab-Cluster)
 
+# Instructions for running this code
+
 1. Gather all the required text files and pi0 weight files. Mine are saved on the Tufts cluster **ADD PATH TO DIR**. Move all of them to: `<workdir on fermilab>/whipping_star/FormInputs/.`
 
 2. If running as is:
