@@ -2,8 +2,9 @@ This step takes the selection txt files and the pi0 weight files and combines th
 
 This step is done using my branch of whipping star, originally based on Lauren's code. In order for this code to run in its current form, you need to be on the fermilab grid.
 
-whipping star branch:
-Setup on fermilab instructions:
+[My Whipping_Star branch](https://github.com/kmason03/whipping_star/tree/kmason_3plus1) 
+
+[Setup on Fermilab Cluster](https://github.com/kmason03/whipping_star/wiki/Running-on-Fermilab-Cluster)
 
 1. Gather all the required text files and pi0 weight files. Mine are saved on the Tufts cluster **ADD PATH TO DIR**. Move all of them to: `<workdir on fermilab>/whipping_star/FormInputs/.`
 
