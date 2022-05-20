@@ -24,4 +24,6 @@ This takes a while (~ few hours) you probably want to run in a screen.
 * Josh's 1mu1p (from Lauren): form_input_to_sbnfit_forJosh.cpp
 * Katie's pi0 version: form_input_to_sbnfit_forKatie.cpp
 
-Change hardcoded paths to point to the right text files.
+Things to change for a new version:
+* Hardcoded paths to point to the right text files.
+* Make sure all indices being read in match to the correct variables in the text files.
