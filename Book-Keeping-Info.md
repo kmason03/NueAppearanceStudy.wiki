@@ -5,12 +5,12 @@ This page contains useful info for running this code
 folder on tufts:`/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/dlanainputs`
 Sample, filename, POT
 
-** Data Sets ** 
+**Data Sets ** 
 * run 1+2+3 full data with 1e1p selection, test_run123_1e1p_signal_fvv.root, 6.67e20
 * run 1 open data (5e19 set)
 * run 3 open data (1e19 set)
 
-** Fake Data Sets **
+**Fake Data Sets **
 * fake data set 1 run 1, mcc9_fakedata_set1_run1_dlana.root, 1.93e20
 * fake data set 1 run 3b, mcc9_fakedata_set1_run3b_dlana.root, 3.00e20
 * fake data set 2 run 1, mcc9_fakedata_set2_run1_dlana.root, 4.01e20
