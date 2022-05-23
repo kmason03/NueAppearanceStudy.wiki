@@ -5,12 +5,12 @@ This page contains useful info for running this code
 folder on tufts:`/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/dlanainputs`
 Sample, filename, POT
 
-**Data Sets ** 
+**Data Sets** 
 * run 1+2+3 full data with 1e1p selection, test_run123_1e1p_signal_fvv.root, 6.67e20
 * run 1 open data (5e19 set)
 * run 3 open data (1e19 set)
 
-**Fake Data Sets **
+**Fake Data Sets**
 * fake data set 1 run 1, mcc9_fakedata_set1_run1_dlana.root, 1.93e20
 * fake data set 1 run 3b, mcc9_fakedata_set1_run3b_dlana.root, 3.00e20
 * fake data set 2 run 1, mcc9_fakedata_set2_run1_dlana.root, 4.01e20
@@ -33,14 +33,14 @@ Sample, filename, POT
 * ccpi0, mcc9_CC_Pi0_run1_fvv_stripped.root, 6.91e20
 * fullosc, mcc9_v29e_dl_run1_fullosc_v1_1_3_fvv.root, 2.72e20
 
-**Run 2**
+**Run 2 MC**
 * bnb_nu, run2_overlay_stripmine.root, 1.30e21
 * nue_intrinsic, mcc9_v29e_dl_run2_bnb_intrinsics_nue_overlay_finalbdt.root
 * nue lowE (BDT training only), mcc9_intrinsic_nue_lowe_run2_fvv_stripped.root, 7.50e23
 * numu lowE (BDT training only), mcc9_bnb_overlay_lowe_run2_fvv_stripped.root
 * fullosc, dlanafiltercombo_ssnet_wcp_fullosc_run2_v08_00_00_40a_dl_run2.root, 3.34e20
 
-**Run 3**
+**Run 3 MC**
 * extbnb, mcc9_v29e_dl_run3_G1_extbnb_finalbdt.root
 * bnb_nu, mcc9_v29e_dl_run3b_bnb_nu_overlay_nocrtremerge_finalbdt.root
 * nue_intrinsic, mcc9_v29e_dl_run3b_bnb_intrinsic_nue_overlay_nocrtremerge_finalbdt.root
