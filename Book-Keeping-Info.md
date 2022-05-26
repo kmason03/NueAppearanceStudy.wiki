@@ -24,10 +24,10 @@ Sample, filename, POT
 * fake data set 7 run 3b, mcc9_fakedata_set7_run3_dlana.root, 2.05e20
 
 **Run 1 MC**
-* extbnb, mcc9_v28_wctagger_extbnb_finalbdt.root, 
+* extbnb, mcc9_v28_wctagger_extbnb_finalbdt.root, 1.05e20
 * bnb_nu, mcc9_highstats_detvar_bnb_nu_overlay_cv_run1_dlana.root, 1.34e21
-* nue_intrinsic, run1_intrinsics_rerun_stripmine.root
-* nue lowE (BDT training only), mcc9_v29e_run1_bnb_intrinsic_nue_overlay_LowE.root
+* nue_intrinsic, run1_intrinsics_rerun_stripmine.root, 
+* nue lowE (BDT training only), dlfullchain_bnb_intrinsic_nue_overlay_lowE_v08_00_00_40a_dl_run1_rerun_dlana_stripped.root, 6.05e23
 * numu lowE (BDT training only), mcc9_v29e_run1_bnb_nu_overlay_LowE.root
 * ncpi0, mcc9_NC_Pi0_run1_fvv_stripped.root, 2.90e21
 * ccpi0, mcc9_CC_Pi0_run1_fvv_stripped.root, 6.91e20
@@ -37,7 +37,7 @@ Sample, filename, POT
 * bnb_nu, run2_overlay_stripmine.root, 1.30e21
 * nue_intrinsic, mcc9_v29e_dl_run2_bnb_intrinsics_nue_overlay_finalbdt.root
 * nue lowE (BDT training only), mcc9_intrinsic_nue_lowe_run2_fvv_stripped.root, 7.50e23
-* numu lowE (BDT training only), mcc9_bnb_overlay_lowe_run2_fvv_stripped.root
+* numu lowE (BDT training only), mcc9_v40_bnb_nu_overlay_lowE_run2_dlana.root, 2.023e21
 * fullosc, dlanafiltercombo_ssnet_wcp_fullosc_run2_v08_00_00_40a_dl_run2.root, 3.34e20
 
 **Run 3 MC**
