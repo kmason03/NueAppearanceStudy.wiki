@@ -17,15 +17,22 @@ Step 2: Transfer files to tufts instructions (from 2021, may not be completely u
 
 Step 3: [Run 1e1p BDT selection and make txt files](https://github.com/kmason03/NueAppearenceStudy/wiki/1e1p-Selection) (to do: get the 1mu1p selection instructions from Josh)
 
+* Input files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/dlanainputs`
+* Output files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles`
+
 Step 4: [Get the pi0 weight text files](https://github.com/kmason03/NueAppearenceStudy/wiki/Getting-the-pi0-weights)
+
+* Input files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles` , `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0truth_jsons`
+* Output files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0weights_txtfiles`
 
 Step 5: [Form SBNFit input root files](https://github.com/kmason03/NueAppearenceStudy/wiki/Form-Input-Root-Files)
 
-Step 6: get reweightable systematic uncertainties
+* Input files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles` , `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0weights_txtfiles`
+* Output files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_rootfiles`
 
-Step 7: get detector systematics
+Step 6: Get [Detector Systematics](https://github.com/kmason03/NueAppearanceStudy/wiki/Detector-Systematic-Uncertainties) 
 
-Step 8: put all inputs on tufts to run SBNFit code
+Step 7: Get [Reweightable systematics](https://github.com/kmason03/NueAppearanceStudy/wiki/Reweightable-Systematic-Uncertainties) and combine
 
 ## **Run all of the SBNFit studies**
 
