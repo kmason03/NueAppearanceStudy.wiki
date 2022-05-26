@@ -6,5 +6,10 @@ First grab the input dlana files needed. All of the gen1 input files are stored 
 
 The notebook to run the selection in NueAppearenceStudy/FilePrep/FinalPredictionBDTensemble.ipynb
 
+
+My output text files from this step are saved on the tufts cluster here: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles/1e1p`
+
+
+
 # Other useful scripts
 
