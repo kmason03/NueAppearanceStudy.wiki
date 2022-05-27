@@ -8,6 +8,31 @@ Full analysis requires: Access to tufts cluster (if grid resources are needed, e
 
 ![Flow chart of the code steps](https://github.com/kmason03/NueAppearenceStudy/blob/main/CodeFlowChart.png)
 
+## **Required Packages**
+
+NOTE: the work shown here also requires the [whipping_star](https://github.com/kmason03/whipping_star/tree/kmason_3plus1) repository. 
+
+To run the notebooks in this repository I use the lnstrex.mit.edu machine. Many of the lab computers have the packages already installed. One could also use their personal computer. These also have varying degrees of importance depending on which plots you are trying to make.
+
+Needed python packages:
+* matplotlib
+* pickle
+* pandas
+* numpy
+* math 
+* scipy
+* textwrap
+* seaborn
+
+* from mpl_toolkits.axes_grid1 import make_axes_locatable
+
+* import os
+
+* #from PlottingScripts import CV, Spline, Tune1, distVar, distplot_wratio, StackedHisto, SimpleHisto, mcplot, DrawMatrix
+* from PlottingScripts import distVar
+
+* from IPython.core.display import display, HTML
+
 
 ## **Setup all the inputs**
 
