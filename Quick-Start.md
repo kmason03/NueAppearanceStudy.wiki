@@ -23,15 +23,7 @@ Needed python packages:
 * scipy
 * textwrap
 * seaborn
-
-* from mpl_toolkits.axes_grid1 import make_axes_locatable
-
-* import os
-
-* #from PlottingScripts import CV, Spline, Tune1, distVar, distplot_wratio, StackedHisto, SimpleHisto, mcplot, DrawMatrix
-* from PlottingScripts import distVar
-
-* from IPython.core.display import display, HTML
+* mpl_toolkits
 
 
 ## **Setup all the inputs**
