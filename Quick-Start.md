@@ -2,6 +2,8 @@
 
 Welcome to the NueAppearenceStudy wiki!
 
+My thesis (on MicroBooNE docdb, you can email me for it if you don't have access): <add link> 
+
 For questions contact: masonkatie31@gmail.com
 
 Full analysis requires: Access to tufts cluster (if grid resources are needed, else can just use fermigrid), access to fermigrid, access to place to run notebooks (I use lnstrex machine, can also use personal computer).
@@ -57,7 +59,11 @@ Studies include: Wilks' theorem sensitivity, Fake data studies, Data results, FC
 
 SBNfit is contained in [whipping_star](https://github.com/kmason03/whipping_star/tree/kmason_3plus1)
 
+A description of the scripts I use can be found in [SBNfit Oscillation Studies](https://github.com/kmason03/NueAppearanceStudy/wiki/SBNfit-Oscillation-Studies)
+
 ## **Analyze Results and Make plots**
 
 Step 1: Transfer any output text files from Tufts or whereever SBNFit was run to this directory.
-do in this repository - add in all the instructions on how I run notebooks
+do in this repository 
+
+Step 2: Edit notebooks as needed and run. Some file paths are hard coded as well as plot formatting. A description of the notebooks can be found in [Final Analysis Notebooks]()
