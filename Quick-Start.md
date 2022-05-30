@@ -63,7 +63,11 @@ A description of the scripts I use can be found in [SBNfit Oscillation Studies](
 
 ## **Analyze Results and Make plots**
 
-Step 1: Transfer any output text files from Tufts or whereever SBNFit was run to this directory.
+Step 1: Setup this repository. I use one of the lab computers <add code>
+
+Step 2: Transfer any output text files from Tufts or whereever SBNFit was run to this directory.
 do in this repository 
 
-Step 2: Edit notebooks as needed and run. Some file paths are hard coded as well as plot formatting. A description of the notebooks can be found in [Final Analysis Notebooks]()
+Step 3: Launch jupyter notebook. 
+
+Step 4: Edit notebooks as needed and run. Some file paths are hard coded as well as plot formatting. A description of the notebooks can be found in [Final Analysis Notebooks](https://github.com/kmason03/NueAppearanceStudy/wiki/Final-Analysis-Notebooks)
