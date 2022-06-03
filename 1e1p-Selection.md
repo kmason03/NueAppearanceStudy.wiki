@@ -13,5 +13,4 @@ My output text files from this step are saved on the tufts cluster here: `/clust
 
 
 When you finish, make sure to put the right version of scikit-learn `pip install -U "scikit-learn==0.24.2"`
-# Other useful scripts
 
