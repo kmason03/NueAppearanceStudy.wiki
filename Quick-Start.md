@@ -16,7 +16,7 @@ NOTE: the work shown here also requires the [whipping_star](https://github.com/k
 
 To run the notebooks in this repository I use the lnstrex.mit.edu machine. Many of the lab computers have the packages already installed. One could also use their personal computer. These also have varying degrees of importance depending on which plots you are trying to make.
 
-Needed python packages:
+Needed packages (continuing to update as I go through everything):
 * matplotlib
 * pickle
 * pandas
@@ -26,6 +26,10 @@ Needed python packages:
 * textwrap
 * seaborn
 * mpl_toolkits
+* ROOT
+* sklearn
+* xgboost
+* scikit-learn (two different versions: 0.19.0 for 1e1p selection BDT, 0.24.2 for everything else)
 
 
 ## **Setup all the inputs**
