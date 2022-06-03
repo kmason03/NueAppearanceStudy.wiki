@@ -1,4 +1,5 @@
-Input files needed: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles/` (contains both 1e1p and 1mu1p selections in subdirectories) , `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0truth_jsons/`
+Input files needed: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles/` (contains both 1e1p and 1mu1p selections in subdirectories), `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0truth_jsons/` (contain pi0 true momentum. Gen2 should save this info with the rest of the truth variables if it is needed)
+
 Output files: /cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0weights_txtfiles
 
 ## Get JSON Files with Truth Info on Tufts
