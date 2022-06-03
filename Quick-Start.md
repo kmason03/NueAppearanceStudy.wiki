@@ -36,14 +36,20 @@ Needed packages (continuing to update as I go through everything):
 
 Step 1: Run dlana through the production team (gen 1). For existing file sets, check the [AnalysisTools](https://microboone-exp.fnal.gov/at_work/AnalysisTools/) page. Requires fermilab account.
 
+Description: dlana files are the outputs of the deep-learning reconstruction chain. They are root files containing the reconstructed info used in our selection (and truth info if they are simulation). A subset are fvv files which only has the information that is needed directly for the selection.
+
 Step 2: Transfer files to tufts instructions (from 2021, may not be completely up to date): [Full-Transfer-Process](https://github.com/LArbys/singularity-xrootd/wiki/Full-Transfer-Process). Google doc with location of already transfered files on Tufts: [File locations](https://docs.google.com/spreadsheets/d/10hCG7TKdz8cop-NViq_OMFXHRIPNJeFbh2cfBakcvTs/edit#gid=0)
 
 Step 3: [Run 1e1p BDT selection and make txt files](https://github.com/kmason03/NueAppearenceStudy/wiki/1e1p-Selection) (to do: get the 1mu1p selection instructions from Josh)
+
+Description: takes the dlana root files and runs the 1e1p BDT on them. Outputs needed for this study are txt files where each line is a list of many reconstructed variables for each event. This was originally designed for the LEE so many variables are not actually used, but they are kept here in case cross checks are needed.
 
 * Input files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/dlanainputs`
 * Output files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles`
 
 Step 4: [Get the pi0 weight text files](https://github.com/kmason03/NueAppearenceStudy/wiki/Getting-the-pi0-weights)
+
+Description: We apply event weights to all our selections based on the pi0. If there is a true neutral pion in the event it is given a weight. If there is no pi0, the weight given is 1.0. The output is another set of txt files. It lines up with the selection files and gives the additional event weight.
 
 * Input files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles` , `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0truth_jsons`
 * Output files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/pi0weights_txtfiles`
