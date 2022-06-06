@@ -69,7 +69,7 @@ Studies include: Wilks' theorem sensitivity, Fake data studies, Data results, FC
 
 SBNfit is contained in [whipping_star](https://github.com/kmason03/whipping_star/tree/kmason_3plus1)
 
-A description of the scripts I use can be found in [SBNfit Oscillation Studies](https://github.com/kmason03/NueAppearanceStudy/wiki/SBNfit-Oscillation-Studies)
+A description of the scripts I use can be found in [SBNfit Oscillation Studies](https://github.com/kmason03/NueAppearanceStudy/wiki/SBNfit-Oscillation-Studies). Also included is a tutorial script to learn how the code works.
 
 ## **Analyze Results and Make plots**
 
