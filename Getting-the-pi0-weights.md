@@ -14,7 +14,7 @@ This step is all done in a notebook in this repository and should be straight fo
 3. Run the notebook. Output is a text file of each selection with the events and the weights. A weight of 1.0 is given for events with no true pi0.
 
 
-Gen 1 weight formula:
+Gen 1 weight formula (p = true pi0 momentum):
 * CC Weight = (3.43e{10^{-6}})p^2-(0.0039)p +1.784
 * NC Weight = (1.89e{10^{-6}})p^2-(0.0032)p +1.442
 
