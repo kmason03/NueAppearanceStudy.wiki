@@ -10,7 +10,6 @@ Full analysis requires: Access to tufts cluster (if grid resources are needed, e
 
 ![Flow chart of the code steps](https://github.com/kmason03/NueAppearenceStudy/blob/main/CodeFlowChart.png)
 
-## **Required Packages**
 
 NOTE: the work shown here also requires the [whipping_star](https://github.com/kmason03/whipping_star/tree/kmason_3plus1) repository. 
 
