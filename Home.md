@@ -39,10 +39,14 @@ git pull https://github.com/kmason03/NueAppearanceStudy.git
 cd NueAppearanceStudy
 ```
 
+Many of my notebooks use txt files that are the outputs of my SBNfit studies. I am saving all of mine in: `\cluster\tufts\wongjiradlabnu\gen1_oscanalysis\SBNfitoutputs\.` if you don't need to rerun a study. Copy them to your working directory.
 
-Finally launch jupyter notebook. Once you run this command, an address for you to copy and paste into your browser will be given.
+Now launch jupyter notebook. Once you run this command, an address for you to copy and paste into your browser will be given.
 ```
 jupyter notebook --port=800X
 ```
+
+I've made a notebook that just allows you to test all the inputs: ImportTest.ipynb. Make sure it runs without errors, then you should be good to go.
+
 
 
