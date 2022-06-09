@@ -1,6 +1,6 @@
 This page contains a description of my oscillation studies in the whipping star repository, in the [Appearance](https://github.com/kmason03/whipping_star/tree/kmason_3plus1/Appearence) folder. They are designed to be run on the Tufts cluster. 
 
-NOTE: Many of the scripts used here were made before Taritree's update. I am working on updating them.
+NOTE: Many of the scripts used here were made before Taritree's update. They still run, just not as quickly. Also may use out of date minimizer.
 
 **Tutorial**
 
@@ -17,11 +17,28 @@ Simple description:
 * Finally we compare this R_crit map to our map of R from the sensitivity. If R_sens<R_crit, the oscillation parameters will be allowed if data=null model.
 
 Steps:
-* The script to run this is in whipping_star and the notebook to make plots is in this repository to show I link the two.
-* First set up the whipping_star repository on Tufts
-* making plots
+* The script to run this is in whipping_star and the notebook to make plots is in this repository.
+* First set up the whipping_star repository on Tufts with [these instructions](https://github.com/kmason03/whipping_star/wiki/Running-on-the-Tufts-cluster)
+* Edit the xml to point to your version of the files (if you wish, everyone should have access to the default path). This is also where you can change things like POT scaling, energy spectrum binning, and final selection cuts.
+* Run the toy script (takes ~25 minutes) 
+```
+cd <whipping_star dir>/build/Appearence/
+make
+./DL3plus1_FCtutorial
+```
+The output is three text files. One has the -2LLH for the sensitivity at each grid point (sensitivity_tutorial.txt). Each line is its own grid point. The next has the has the FC results (FC_tutorial.txt). There is one line for each universe for each grid point. The line has the R value, the -2LLH bf, -2LLH pt, and the best fit oscillation parameters in the order of delta m^2, Ue4, and Umu4. Finally the last text file contains the grid point edges (bins_tutorial.txt).
 
-Differences between the tutorial and my studies
+* Now we have to run the jupyter notebook to get the plots. Copy the output text files to where ever you have this NueAppearenceStudy repo set up. (i.e. `scp *txt kmason@lnstrex.mit.edu:/home/kmason/fullosc/NueAppearenceStudy/.`)
+
+* My instructions on the trex machine: (replace 800X with an open node, I use 8004)
+```
+ssh  -L 127.0.0.1:800X:localhost:800X <username>@lnstrex.mit.edu
+cd ubdl
+source setenv_py3.sh
+source configure.sh
+cd ..
+jupyter notebook --port=800X
+```
 
 **Description of Studies**
 
@@ -38,6 +55,5 @@ Data Results (updated version for FC)
 FC script
 
 **Setting up and running grid jobs**
-
 
 Many of these also have corresponding grid scripts...
