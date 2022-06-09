@@ -39,7 +39,7 @@ git pull https://github.com/kmason03/NueAppearanceStudy.git
 cd NueAppearanceStudy
 ```
 
-Many of my notebooks use txt files that are the outputs of my SBNfit studies. I am saving all of mine in: `\cluster\tufts\wongjiradlabnu\gen1_oscanalysis\SBNfitoutputs\.` if you don't need to rerun a study. Copy them to your working directory.
+Many of my notebooks use txt files that are the outputs of my SBNfit studies. I am saving all of mine in: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/SBNfitoutputs` if you don't need to rerun a study. Copy them to your working directory.
 
 Now launch jupyter notebook. Once you run this command, an address for you to copy and paste into your browser will be given.
 ```
