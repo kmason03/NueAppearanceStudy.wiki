@@ -14,7 +14,7 @@ Full analysis requires: Access to tufts cluster (if grid resources are needed, e
 
 NOTE: the work shown here also requires the [whipping_star](https://github.com/kmason03/whipping_star/tree/kmason_3plus1) repository. 
 
-To run the notebooks in this repository I use the lnstrex.mit.edu machine. Many of the lab computers have the packages already installed. One could also use their personal computer. These also have varying degrees of importance depending on which plots you are trying to make.
+To run the notebooks in this repository I use the lnstrex.mit.edu machine. Many of the lab computers have the packages already installed. One could also use their personal computer. These also have varying degrees of importance depending on which plots you are trying to make. ROOT and matplotlib are critical
 
 Needed packages (continuing to update as I go through everything):
 * matplotlib
