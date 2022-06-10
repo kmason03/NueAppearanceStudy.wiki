@@ -33,10 +33,7 @@ The output is three text files. One has the -2LLH for the sensitivity at each gr
 * My instructions on the trex machine: (replace 800X with an open node, I use 8004)
 ```
 ssh  -L 127.0.0.1:800X:localhost:800X <username>@lnstrex.mit.edu
-cd ubdl
-source setenv_py3.sh
-source configure.sh
-cd ..
+source /usr/local/root/6.16.00_py3/bin/thisroot.sh
 jupyter notebook --port=800X
 ```
 
