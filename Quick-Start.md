@@ -77,7 +77,11 @@ A description of the scripts I use can be found in [SBNfit Oscillation Studies](
 
 ## **Analyze Results and Make plots**
 
-Step 1: Setup this repository. I use one of the lab computers <add code>
+Note: my versions of these plots are saved as pickle files. If only formatting changes are needed you can quickly load them into python and make changes. They are: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/plotpkls`
+
+My inputs to these notebooks are all saved: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/SBNfitoutputs`. They are my outputs from the previous steps
+
+Step 1: Setup this repository. I use one of the lab computers
 
 Step 2: Transfer any output text files from Tufts or whereever SBNFit was run to this directory.
 do in this repository 
