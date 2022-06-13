@@ -59,8 +59,13 @@ Step 5: [Form SBNFit input root files](https://github.com/kmason03/NueAppearence
 * Output files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_rootfiles`
 
 Step 6: Get [Detector Systematics](https://github.com/kmason03/NueAppearanceStudy/wiki/Detector-Systematic-Uncertainties) 
+* Input files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/detvar/inputs/`
+* Output files: (combined) `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/detvar/outputs/covMat_Enu_Tot_bigbin.csv`, (1e1p only) `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/detvar/outputs/`
 
 Step 7: Get [Reweightable systematics](https://github.com/kmason03/NueAppearanceStudy/wiki/Reweightable-Systematic-Uncertainties) and combine
+
+* Input files: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_rootfiles`
+* Output files: (reweightable only)  `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/aux/DL_full.SBNcovar_bigbin.root`, (combined) `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/aux/katieversion_bigbins_tot.SBNcovar.root`
 
 ## **Run all of the SBNFit studies**
 
