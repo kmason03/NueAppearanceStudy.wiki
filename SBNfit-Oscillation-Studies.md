@@ -2,7 +2,7 @@ This page contains a description of my oscillation studies in the whipping star 
 
 NOTE: Many of the scripts used here were made before Taritree's update. They still run, just not as quickly. Also may use out of date minimizer.
 
-**Tutorial**
+## **Tutorial**
 
 Goal of Tutorial: run a toy Feldman-cousins' method and get a toy sensititivty. 
 
@@ -37,20 +37,31 @@ source /usr/local/root/6.16.00_py3/bin/thisroot.sh
 jupyter notebook --port=800X
 ```
 
-**Description of Studies**
+## **Description of Studies**
+All scripts in [whipping_star/Appearence](https://github.com/kmason03/whipping_star/tree/kmason_3plus1/Appearence)
 
-Pre-generate oscillation spectra for different Delta m^2
+Instructions for running (starting in whipping_star dir and assuming you have already set up):
+```
+cd build/Appearence/
+make
+./<scriptname> <any necessary inputs>
+```
 
-Wilk's theorem sensitivity
+List of scripts:
+* DL3plus1_data.cc: Data Results (thesis version)
+* DL3plus1_fakedata.cc: Fake data studies (Wilk's theorem)
+* DL3plus1_FC.cc: (out of date) original FC tests used for thesis. Kept in case any checks are needed
+* DL3plus1_FCTests.cc: (out of date) Taritree's FC tests 
+* DL3plus1_FCtutorial.cc: tutorial script described above
+* DL3plus1_FCwregen.cc: Katie's final FC script!! used to run full grid jobs.
+* DL3plus1_massgen.cc: (no longer necessary, be be helpful for quick tests) Pre-generate oscillation spectra for different Delta m^2
+* DL3plus1_siginject.cc: signal injection study
+* DL3plus1_sysgen.cc: USED ON FERMILAB ONLY. generates reweightable systematic uncertainty
+* DL3plus1_testregen.cc: (out of date) Taritree's regen tests
+* DL3plus1Sens.cc: gets the sensitivity -2LLH at each grid point
+* DL3plus1AppearenceSens.cc: (very out of date) original 2d only nue appearence. may be useful for cross-checks?
 
-Fake data studies (Wilk's theorem)
 
-Data Results (thesis version)
+## **Setting up and running grid jobs**
 
-Data Results (updated version for FC)
-
-FC script
-
-**Setting up and running grid jobs**
-
-Many of these also have corresponding grid scripts...
+Many of these also have corresponding grid scripts.
