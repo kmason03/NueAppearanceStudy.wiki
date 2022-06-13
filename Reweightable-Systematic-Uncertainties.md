@@ -43,10 +43,11 @@ Reinteraction:
 *   <whitelist>reinteractions_proton_Geant4</whitelist>
 
 3. Run the script: [DL3plus1_sysgen.cc](https://github.com/kmason03/whipping_star/blob/kmason_3plus1/Appearence/DL3plus1_sysgen.cc) (Assuming you already set up whipping star)
-
-`cd whipping_star/build/Appearence/`
-`make`
-`./DL3plus1_sys`
+```
+cd whipping_star/build/Appearence/
+make
+./DL3plus1_sys
+```
 
 Outputs:
 * pdfs with images of matrices and spectra
