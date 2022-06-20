@@ -63,5 +63,58 @@ List of scripts:
 
 
 ## **Setting up and running grid jobs**
+Location: `whipping_star/gridscripts/`, [github link](https://github.com/kmason03/whipping_star/tree/kmason_3plus1/gridscripts)
 
-Many of these also have corresponding grid scripts.
+Many of the studies are set up to have corresponding grid scripts. The most important right now is DL3plus1_FCwregen.cc, but you can see other examples in the directory.
+
+DL3plus1_FCwregen is set up  currently to run 1000 psuedo-experiments for a specified grid point. Running the script 15625 times is a job for the cluster! The maximum number you are allowed to submit at once is 2000. I often submit 1995 so I have a few slots for interactive nodes. There are a few things you need to do/change to run this yourself. Also, make sure you are testing every step of the way. First in an interactive node with just a few universes, then a single grid job, then check output of single job. This process in particular is computationally heavy
+
+1. Make sure you have built any changes you made to the main script. (i.e. if you change paths/ num for fake universes/ etc.). This is done on an interactive node (instructions [here](https://github.com/kmason03/whipping_star/wiki/Running-on-the-Tufts-cluster) ). 
+
+2. Now go back to the login node and navigate to the grid scripts directory. There are two scripts: runjob_FCFull.sh and submit_runjob_FCFull.sh. The submit script specifies the grid job setting and launches the container for each job. 
+
+3. Setup the input list of files. The script `getmakeups.sh` makes a list of all the expected output files. Change the path and file name in the third line to be what you want. Then run: 
+```
+source getmakeups.sh
+```
+
+4. For the first time running, copy the list of all files to be the makeup files list. This is what the grid jobs will run over.
+```
+scp allfiles.txt makeuplist.txt
+```
+5. Edit the submit_runjob_FCFull.sh script. These are the lines that are the submission parameters.
+* job names `#SBATCH --job-name=FCmakeuptest`
+* log names: `#SBATCH --output=log-FCmakeup`
+* where to run. wongjiradlab also works if it isn't being used. `#SBATCH --partition batch`
+* maximum time for a single job. I was super generous to allow for complicated minimizations `#SBATCH --time=0-60:00:00`
+* how much memory: I found 4000 for the first batch was sufficient, then increased it for the second round of makeups `#SBATCH --mem-per-cpu=6000`
+* how many jobs to run: max =1999: `#SBATCH --array=0-1230`
+* some of the nodes do not load the container properly. exclude them: `#SBATCH --exclude=i2cmp001,i2cmp023,c1cmp003,c1cmp004`
+
+Also edit the directory paths to your version
+
+6. Edit `runjob_FCFull.sh`. change the following lines to point to the list of makeup files you want to run and to the grid point id in that list.
+```
+makeupfile=`sed -n ${line}p <work_dir>/whipping_star/gridscripts/makeuplist.txt`
+jobnum=${makeupfile:104:5}
+```
+Also make sure the output files are moved to a directory you want them in.
+
+7. Submit the batch of jobs.
+```
+sbatch submit_runjob_FCFull.sh
+```
+You can monitor the progress with 
+```
+watch squeue -u <tufts username>
+```
+
+8. Once they finish, check the length of the output files (you will have to edit this script), make a list of completed jobs, update the list of jobs to run, then resubmit.
+```
+source checklength.sh
+ls <full path to outputs>/*  > successful.txt
+diff --new-line-format="" --unchanged-line-format=""  allfiles.txt successful.txt >makeuplist.txt
+sbatch submit_runjob_FCFull.sh
+```
+
+9. Once everything has finished (~1 week of submitting a batch everyday), copy everything over to where you run notebooks. I use `FCMethod.ipynb` to analyze my results. You can do this partway through to check outputs as well.
