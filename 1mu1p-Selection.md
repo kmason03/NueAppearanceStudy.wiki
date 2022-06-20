@@ -4,3 +4,5 @@ dlana files saved on the Tufts Cluster: `/cluster/tufts/wongjiradlabnu/gen1_osca
 
 Selection text files should go here: `/cluster/tufts/wongjiradlabnu/gen1_oscanalysis/selection_txtfiles/1mu1p` 
 
+Test Edit (Check Permissions)
+
