@@ -20,7 +20,7 @@ If cloning from github, you want the **1m1pEnsemble** branch (not main!). Now wh
 
 These scripts are modeled after the notebooks: BDT/TrainBDT_py2.ipynb, BDT/FinalPredictionBDTensemble_jmills_2.ipynb, BDT/FinalPredictionBDTensemble_DATA.ipynb and BDT/StackedPlotMaker-NewFilterCheck.ipynb
 
-The first script is responsible for loading in the dlana files and training BDTs to separate well reconstructed CCQE 1m1p events from background. It is quite slow, and seems to take O(6-12 hours) to train a 10 BDT ensemble for each run. The second and third script take those BDT ensembles and apply them to the Prediction ( _MC.py ) and the Observation ( _Data.py ). The BDT ensemble is applied differently because Prediction events are only scored using their validation BDTs in the ensemble. Further the data files do not have all the truth variables. Once scored, these scripts dump the output in the form of Parquet files. The MC script is somewhat slow, but the Data script is very fast.
+The first script is responsible for loading in the dlana files and training BDTs to separate well reconstructed CCQE 1m1p events from background. It is quite slow, and seems to take O(6-12 hours) to train a 10 BDT ensemble for each run. The BDT weights are saved in BDT/BDTWeights/new/ScriptDirDefault The second and third script take those BDT ensembles and apply them to the Prediction ( _MC.py ) and the Observation ( _Data.py ). The BDT ensemble is applied differently because Prediction events are only scored using their validation BDTs in the ensemble. Further the data files do not have all the truth variables. Once scored, these scripts dump the output in the form of Parquet files. The MC script is somewhat slow, but the Data script is very fast.
 
 Script 4 is responsible for making Plots of the format the DL group has made in the past for our different variables. It imports covariance matrices and pi0weights and has the POTs of samples hardcoded in. The script runs pretty fast. By default it only plots the reco energy spectrum, but lines can be uncommented to plot and save other variables. Plots are placed in BDT/Plots/TAGNAME/
 
@@ -30,4 +30,5 @@ These scripts make use of functions/classes kept in
 * BDT/SelectionDefs.py
 * BDT/SelectionHelper.py
 
-
+If for some reason you cannot find a file you need, I have (at time of this writing) a working repository on Taritree's Mayer Computer, in directory:
+`/home/jmills/workdir/trial_1m1pSel/1e1pSelectionPrime/`
