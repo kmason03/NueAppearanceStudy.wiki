@@ -11,7 +11,7 @@ The code repository to run the selection starting on the dlana files is kept in
 
 This is a private repository of Nick Kamp's nwkamp@mit.edu that you will need to get permission to clone. If that's a problem, then I've (Joshua Mills) cloned a fresh untouched version and put it on the Tufts Cluster in `/cluster/tufts/wongjiradlabnu/jmills09/1e1pSelection/` you might need Taritree's help to get permission to copy it out of there, but that should help. 
 
-If cloning from github, you want the **1m1pEnsemble** branch (not main!). Now when this code was originally run it was done in jupyter notebooks, but I've since changed the code to run simple python scripts for an easier time keeping things straight. There are 4 basic scripts to worry about, and they all sit in the BDT folder. Specifically (in order they should be run) they are:
+If cloning from github, you want the **1m1pEnsemble** branch (not main!). I've included some helpful commands on copying the appropriate files for this to run in the file `NotesToGetRunning.sh` in the repo's base directory. Now when this code was originally run it was done in jupyter notebooks, but I've since changed the code to run simple python scripts for an easier time keeping things straight. There are 4 basic scripts to worry about, and they all sit in the BDT folder. Specifically (in order they should be run) they are:
 
 1. BDT/Script_TrainBDT.py
 2. BDT/Script_FinalPred_MC.py
