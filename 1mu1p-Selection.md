@@ -32,3 +32,16 @@ These scripts make use of functions/classes kept in
 
 If for some reason you cannot find a file you need, I have (at time of this writing) a working repository on Taritree's Mayer Computer, in directory:
 `/home/jmills/workdir/trial_1m1pSel/1e1pSelectionPrime/`
+
+         _==/            i     i           \==_ 
+        /XX/             |\___/|            \XX\    
+       /XXXX\            |XXXXX|            /XXXX\   
+      |XXXXXX\_         _XXXXXXX_         _/XXXXXX|   
+     XXXXXXXXXXXxxxxxxxXXXXXXXXXXXxxxxxxxXXXXXXXXXXX   
+    |XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX|  
+    XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX   
+    |XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX|   
+     XXXXXX/^^^^^\XXXXXXXXXXXXXXXXXXXXX/^^^^^\XXXXXX    
+      |XXX|       \XXX/^^\XXXXX/^^\XXX/       |XXX|    
+       \XX\        \X/    \XXX/    \X/       /XX/    
+           \        |      \X/      |       /     
