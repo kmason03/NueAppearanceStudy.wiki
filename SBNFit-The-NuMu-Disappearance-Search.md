@@ -30,3 +30,18 @@ First and foremost:
 `DLNuMuDisappearanceSens_DataTest.cc` -- This script creates the grid of R values using the Data. The data bin values are hardcoded in rather than reading from a file. Make sure that the fakeData (its a bad name, I know) vector is set to the data values.
 
 Scripts `_RateOnly.cc` and `_ScalingTest.cc` are to perform a single bin, rate-only analysis, and a scalingtest (pretend we have higher stats) analysis. 
+
+
+
+         _==/            i     i           \==_ 
+        /XX/             |\___/|            \XX\    
+       /XXXX\            |XXXXX|            /XXXX\   
+      |XXXXXX\_         _XXXXXXX_         _/XXXXXX|   
+     XXXXXXXXXXXxxxxxxxXXXXXXXXXXXxxxxxxxXXXXXXXXXXX   
+    |XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX|  
+    XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX   
+    |XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX|   
+     XXXXXX/^^^^^\XXXXXXXXXXXXXXXXXXXXX/^^^^^\XXXXXX    
+      |XXX|       \XXX/^^\XXXXX/^^\XXX/       |XXX|    
+       \XX\        \X/    \XXX/    \X/       /XX/    
+           \        |      \X/      |       /     
