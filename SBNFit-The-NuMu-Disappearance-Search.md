@@ -7,7 +7,7 @@ Note that before you start working with this, you'll need to have Formed Input R
 https://github.com/kmason03/NueAppearanceStudy/wiki/Form-Input-Root-Files, you'll want to run form_input_to_sbnfit_forJosh#.cpp where # goes from 1-3 to do each run, but otherwise the process is the same as Katie's tutorial.
 
 I'm working on getting permission to push the branch to github from Katie, but the repo exists on the Tufts Cluster here:
-/cluster/tufts/wongjiradlabnu/jmills09/thesis_whipping_star/whipping_star/
+`/cluster/tufts/wongjiradlabnu/jmills09/thesis_whipping_star/whipping_star/` If you are looking for any files, and they seem to be hardcoded to `/cluster/tufts/wongjiradlab/jmills09/whipping_star/` then they SHOULD have been moved to the above directory, but 
 
 The analysis scripts live in NuMuDisappearance/, and make use of functions I wrote in MillsFunctions.h and .cxx in inc/ and src/ respectively.
 
