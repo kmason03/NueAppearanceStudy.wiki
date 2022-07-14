@@ -36,6 +36,9 @@ Scripts `_RateOnly.cc` and `_ScalingTest.cc` are to perform a single bin, rate-o
 Once you've ran a script and have the R-term output files you need, you can jump over to a separate repository 
 https://github.com/kmason03/NueAppearanceStudy/tree/jmills_branch Note the jmills_branch. My instance of this repository exists on TREX, in `/home/jmills/workdir/Disappearance/NueAppearanceStudy/` In `/home/jmills/workdir/Disappearance/` there is an `infiles/` directory with input files, and a `newLimits/` directory that I keep the saved disappearance sensitivity and exclusion contours. Here you'll find jupyter notebooks that are conveniently set up to plot your results. There are two main notebooks, first you want to use `FrequentistStudyPlots-ShapeRate.ipynb` to analyze the RTerm outputs, and save contours. You'll note things get saved in the newLimits directory mentioned. These limit contours are then plotted using the SensContourOverlay.ipynb notebook.
 
+Also note a few other scripts:
+`NormUncertainty.py` -- This script makes plots of the normalization uncertainty from the different systematics
+
 
 
          _==/            i     i           \==_ 
